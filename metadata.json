@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio MUA Wisuda",
+  "description": "Website portofolio profesional Make Up Artist (MUA) khusus wisuda dengan gaya visual cute, feminin, dan interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

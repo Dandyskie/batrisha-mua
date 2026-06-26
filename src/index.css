@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Fredoka", sans-serif;
+  
+  --color-brand-pink: #FFB6C1;
+  --color-brand-pink-light: #FFF0F2;
+  --color-brand-cream: #FFF8F0;
+  --color-brand-lavender: #DCC6FF;
+  --color-brand-peach: #FFDAB9;
+  --color-brand-brown: #4B3A34;
+  --color-brand-brown-light: #7D6357;
+}
+
+@layer utilities {
+  .border-cartoon {
+    border: 3px solid #4B3A34;
+  }
+  .shadow-cartoon {
+    box-shadow: 4px 4px 0px 0px #4B3A34;
+  }
+  .shadow-cartoon-lg {
+    box-shadow: 8px 8px 0px 0px #4B3A34;
+  }
+  .shadow-cartoon-sm {
+    box-shadow: 2px 2px 0px 0px #4B3A34;
+  }
+  .shadow-cartoon-pink {
+    box-shadow: 4px 4px 0px 0px #FFB6C1;
+  }
+  .shadow-cartoon-lavender {
+    box-shadow: 4px 4px 0px 0px #DCC6FF;
+  }
+  .shadow-cartoon-peach {
+    box-shadow: 4px 4px 0px 0px #FFDAB9;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(3deg);
+  }
+}
+
+@keyframes float-reverse {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(8px) rotate(-3deg);
+  }
+}
+
+@keyframes spin-slow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes pulse-soft {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+
+.animate-float-slow {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-medium {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: float-reverse 5s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3.5s ease-in-out infinite;
+}
+
+/* Custom styles for smooth scroll and selection colors */
+html {
+  scroll-behavior: smooth;
+  color: #4B3A34;
+  background-color: #FFF8F0;
+}
+
+::selection {
+  background-color: #FFB6C1;
+  color: #4B3A34;
+}
+
+/* Custom scrollbar in cute theme style */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF8F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFB6C1;
+  border-radius: 9999px;
+  border: 2px solid #FFF8F0;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4B3A34;
+}
+
