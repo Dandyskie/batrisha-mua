@@ -128,7 +128,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           >
             <div className="relative rounded-2xl overflow-hidden border-cartoon aspect-square bg-brand-pink/10">
               <img
-                src="/public/kakbrina-hero.jpg"
+                src="kakbrina-hero.jpg"
                 alt="Owner MUA Wisuda"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
